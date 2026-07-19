@@ -1,0 +1,58 @@
+# ============================================================
+#  .gitignore — dlia-fpga (Quartus / ModelSim / cocotb)
+#  Tracks SOURCE only. All build outputs and data are ignored.
+# ============================================================
+
+# --- Intel Quartus: compilation outputs & database ---
+db/
+incremental_db/
+output_files/
+qdb/
+timing/
+hc_output/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.rbf
+*.jdi
+*.sld
+*.done
+*.qarlog
+*_assignment_defaults.qdf
+c5_pin_model_dump.txt
+qmegawiz_errors_log.txt
+
+
+# --- ModelSim / Questa ---
+work/
+_check_work/
+_tb_work/
+transcript
+*.wlf
+modelsim.ini
+vish_stacktrace.vstf
+
+# --- cocotb / Icarus / Python ---
+__pycache__/
+*.pyc
+sim_build/
+results.xml
+*.vcd
+*.fst
+cocotb/**/nco_lut.hex     # LUT copied automatically by the runner at test time
+
+# --- Acquisition data & debug (do not commit) ---
+*.csv
+*.stp
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+.claude/
