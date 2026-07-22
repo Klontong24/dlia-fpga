@@ -1,4 +1,4 @@
-# dlia-fpga
+# Digital Lock-in Amplifier
 
 A two-channel **digital lock-in amplifier (DLIA)** on an Intel Cyclone V FPGA.
 
