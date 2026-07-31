@@ -1,7 +1,5 @@
 # Digital Lock-in Amplifier
 
-A two-channel **digital lock-in amplifier (DLIA)** on an Intel Cyclone V FPGA.
-
 It measures the **magnitude** and **phase difference** between two input signals
 (a *body* channel and a *reference* channel) in real time and streams the
 results to a host PC over Ethernet (W5500 / TCP). The full signal chain — NCO,
